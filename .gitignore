@@ -1,0 +1,8 @@
+# Dados brutos (baixar da fonte oficial indicada no README)
+olist_products_dataset.csv
+olist_orders_dataset.csv
+
+# Artefatos Python
+__pycache__/
+*.pyc
+.venv/
